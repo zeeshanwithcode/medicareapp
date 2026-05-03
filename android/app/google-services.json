@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "518265673853",
+    "project_id": "medihealthai-9dfa4",
+    "storage_bucket": "medihealthai-9dfa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518265673853:android:6a17607ca5e52ac226f914",
+        "android_client_info": {
+          "package_name": "com.medicareai.medicareapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "518265673853-0iaqp6lu5lsu46014a3psq4dv2hbnni9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.medicareai.medicareapp",
+            "certificate_hash": "98d4b2856fb0cc55d85d4a9817a2de2634001210"
+          }
+        },
+        {
+          "client_id": "518265673853-0seee9u9ig4drgmcuuqsb9a86ehddkqe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFVGb8QHw_zf5bQGyvvEJx0zbQZSJrSqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "518265673853-0seee9u9ig4drgmcuuqsb9a86ehddkqe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
